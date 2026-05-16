@@ -1,0 +1,71 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{827E0CD3-B72D-47B6-A68D-7590B98EB39B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "User.SimHubTasmotaPlugin", "src\User.SimHubTasmotaPlugin\User.SimHubTasmotaPlugin.csproj", "{0A331B63-4037-4E7D-B3B7-457C00F94135}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "tests", "tests", "{0AB3BF05-4346-4AA6-1389-037BE0695223}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "User.SimHubTasmotaPlugin.Tests", "tests\User.SimHubTasmotaPlugin.Tests\User.SimHubTasmotaPlugin.Tests.csproj", "{3D1794DD-7EAF-42DD-9C80-2BCFE523B0D6}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "User.SimHubTasmotaPlugin.Core", "src\User.SimHubTasmotaPlugin.Core\User.SimHubTasmotaPlugin.Core.csproj", "{40D2E095-0A8D-48AA-8D8D-113413A0D6B8}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Debug|x64 = Debug|x64
+		Debug|x86 = Debug|x86
+		Release|Any CPU = Release|Any CPU
+		Release|x64 = Release|x64
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{0A331B63-4037-4E7D-B3B7-457C00F94135}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0A331B63-4037-4E7D-B3B7-457C00F94135}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0A331B63-4037-4E7D-B3B7-457C00F94135}.Debug|x64.ActiveCfg = Debug|Any CPU
+		{0A331B63-4037-4E7D-B3B7-457C00F94135}.Debug|x64.Build.0 = Debug|Any CPU
+		{0A331B63-4037-4E7D-B3B7-457C00F94135}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{0A331B63-4037-4E7D-B3B7-457C00F94135}.Debug|x86.Build.0 = Debug|Any CPU
+		{0A331B63-4037-4E7D-B3B7-457C00F94135}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0A331B63-4037-4E7D-B3B7-457C00F94135}.Release|Any CPU.Build.0 = Release|Any CPU
+		{0A331B63-4037-4E7D-B3B7-457C00F94135}.Release|x64.ActiveCfg = Release|Any CPU
+		{0A331B63-4037-4E7D-B3B7-457C00F94135}.Release|x64.Build.0 = Release|Any CPU
+		{0A331B63-4037-4E7D-B3B7-457C00F94135}.Release|x86.ActiveCfg = Release|Any CPU
+		{0A331B63-4037-4E7D-B3B7-457C00F94135}.Release|x86.Build.0 = Release|Any CPU
+		{3D1794DD-7EAF-42DD-9C80-2BCFE523B0D6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3D1794DD-7EAF-42DD-9C80-2BCFE523B0D6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3D1794DD-7EAF-42DD-9C80-2BCFE523B0D6}.Debug|x64.ActiveCfg = Debug|Any CPU
+		{3D1794DD-7EAF-42DD-9C80-2BCFE523B0D6}.Debug|x64.Build.0 = Debug|Any CPU
+		{3D1794DD-7EAF-42DD-9C80-2BCFE523B0D6}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{3D1794DD-7EAF-42DD-9C80-2BCFE523B0D6}.Debug|x86.Build.0 = Debug|Any CPU
+		{3D1794DD-7EAF-42DD-9C80-2BCFE523B0D6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3D1794DD-7EAF-42DD-9C80-2BCFE523B0D6}.Release|Any CPU.Build.0 = Release|Any CPU
+		{3D1794DD-7EAF-42DD-9C80-2BCFE523B0D6}.Release|x64.ActiveCfg = Release|Any CPU
+		{3D1794DD-7EAF-42DD-9C80-2BCFE523B0D6}.Release|x64.Build.0 = Release|Any CPU
+		{3D1794DD-7EAF-42DD-9C80-2BCFE523B0D6}.Release|x86.ActiveCfg = Release|Any CPU
+		{3D1794DD-7EAF-42DD-9C80-2BCFE523B0D6}.Release|x86.Build.0 = Release|Any CPU
+		{40D2E095-0A8D-48AA-8D8D-113413A0D6B8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{40D2E095-0A8D-48AA-8D8D-113413A0D6B8}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{40D2E095-0A8D-48AA-8D8D-113413A0D6B8}.Debug|x64.ActiveCfg = Debug|Any CPU
+		{40D2E095-0A8D-48AA-8D8D-113413A0D6B8}.Debug|x64.Build.0 = Debug|Any CPU
+		{40D2E095-0A8D-48AA-8D8D-113413A0D6B8}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{40D2E095-0A8D-48AA-8D8D-113413A0D6B8}.Debug|x86.Build.0 = Debug|Any CPU
+		{40D2E095-0A8D-48AA-8D8D-113413A0D6B8}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{40D2E095-0A8D-48AA-8D8D-113413A0D6B8}.Release|Any CPU.Build.0 = Release|Any CPU
+		{40D2E095-0A8D-48AA-8D8D-113413A0D6B8}.Release|x64.ActiveCfg = Release|Any CPU
+		{40D2E095-0A8D-48AA-8D8D-113413A0D6B8}.Release|x64.Build.0 = Release|Any CPU
+		{40D2E095-0A8D-48AA-8D8D-113413A0D6B8}.Release|x86.ActiveCfg = Release|Any CPU
+		{40D2E095-0A8D-48AA-8D8D-113413A0D6B8}.Release|x86.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{0A331B63-4037-4E7D-B3B7-457C00F94135} = {827E0CD3-B72D-47B6-A68D-7590B98EB39B}
+		{3D1794DD-7EAF-42DD-9C80-2BCFE523B0D6} = {0AB3BF05-4346-4AA6-1389-037BE0695223}
+		{40D2E095-0A8D-48AA-8D8D-113413A0D6B8} = {827E0CD3-B72D-47B6-A68D-7590B98EB39B}
+	EndGlobalSection
+EndGlobal

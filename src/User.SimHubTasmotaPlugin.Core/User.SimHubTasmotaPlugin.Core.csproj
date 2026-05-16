@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net48</TargetFramework>
+    <AssemblyName>User.SimHubTasmotaPlugin.Core</AssemblyName>
+    <RootNamespace>User.SimHubTasmotaPlugin</RootNamespace>
+    <LangVersion>latest</LangVersion>
+    <ProjectGuid>{40D2E095-0A8D-48AA-8D8D-113413A0D6B8}</ProjectGuid>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System.Net.Http" />
+    <Reference Include="GameReaderCommon">
+      <HintPath>$(SIMHUB_INSTALL_PATH)GameReaderCommon.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+</Project>
